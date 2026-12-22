@@ -1,8 +1,5 @@
 # Sexual Violence and GDP Analysis in Asia (2019–2024)
 
-
-# Sexual Violence and GDP Analysis in Asia (2019–2024)
-
 ## Project Overview
 
 This graduate-level data analytics project investigates the relationship between reported sexual violence and GDP per capita across Asian countries from 2019 to 2024 using Python and statistical analysis.
